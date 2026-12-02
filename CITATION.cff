@@ -1,0 +1,46 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "醫話（惠美三白口授，京都大學藏抄本）轉錄 / Iwa (Medical Talks): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-03",
+  "repository-code": "https://github.com/poplolioi11/iwa-emi-sanpaku-kyoto-rb00001224",
+  "url": "https://github.com/poplolioi11/iwa-emi-sanpaku-kyoto-rb00001224",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "History of Medicine",
+    "醫學史",
+    "History of Japanese Medicine",
+    "日本醫學史",
+    "History of Pediatrics",
+    "兒科史",
+    "History of Gynecology",
+    "婦科史",
+    "Medical Education",
+    "醫學教育",
+    "Medical Case Histories",
+    "醫案",
+    "Edo Period",
+    "江戶時代",
+    "Historical Japanese",
+    "歷史日語",
+    "Katakana",
+    "片假名",
+    "Historical Manuscripts",
+    "歷史手稿",
+    "Emi Sanpaku",
+    "惠美三白",
+    "醫話",
+    "寧固醫談",
+    "Iwa"
+  ],
+  "doi": "10.5281/zenodo.24763850"
+}

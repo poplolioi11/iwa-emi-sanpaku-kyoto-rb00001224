@@ -1,0 +1,5145 @@
+{
+  "title": "醫話（惠美三白口授，京都大學藏抄本 RB00001224）",
+  "creator": "Chu, Chen-Yu",
+  "orcid": "https://orcid.org/0009-0003-9738-6914",
+  "doi": "10.5281/zenodo.24763850",
+  "version": "0.1.0",
+  "historical_author": "惠美三白（貞榮）口授，門人某筆受",
+  "historical_editor": null,
+  "publication_date": "2026-12-03",
+  "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00001224",
+  "source_sha256": "9e4165fcdc716a2b0878d70a19130b69287815221d54c1309360f84fa84e6fa0",
+  "coverage": {
+    "frames": 22,
+    "frames_per_volume": {
+      "1": 22
+    },
+    "status": "AI-assisted image review",
+    "restricted_columns": [
+      "p0009-L06",
+      "p0016-L10",
+      "p0016-L11",
+      "p0017-R01",
+      "p0017-R02"
+    ]
+  },
+  "pages": [
+    {
+      "frame": 1,
+      "volume": 1,
+      "image_sha256": "a056930c51f9e9e0c83ded1602ae9a0db970d2cfe81d59a425a1801cb8031c41",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p1",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "case",
+          "observations": [
+            "藍色書函正面，一籤雙列兩書名及冊數。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "cover-title",
+              "text": "医話",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "count",
+              "text": "一冊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "kind": "companion-title",
+              "text": "一字藥名考",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F04",
+              "kind": "count",
+              "text": "一冊",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 2,
+      "volume": 1,
+      "image_sha256": "77a040e176e8249e43441182fe21b7ba711c7ff3ed22c51c120dbbd887f0e269",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p2",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "case-open",
+          "observations": [
+            "書函展開。封面雙列書名在左，書脊雙列書名在中。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "cover-title",
+              "text": "医話",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "count",
+              "text": "一冊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "kind": "companion-title",
+              "text": "一字藥名考",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F04",
+              "kind": "count",
+              "text": "一冊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F05",
+              "kind": "cover-title",
+              "text": "医話",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F06",
+              "kind": "count",
+              "text": "一冊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F07",
+              "kind": "companion-title",
+              "text": "一字藥名考",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F08",
+              "kind": "count",
+              "text": "一冊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F09",
+              "kind": "shelfmark",
+              "text": "富士川本イ□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "書函脊下藍籤褪損，有イ，數字殘。"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 3,
+      "volume": 1,
+      "image_sha256": "c100a9150150c1fdd1eb8cf37a2e10a33c67e87f4f904bc68d7be309d53be0a2",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p3",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "cover",
+          "observations": [
+            "灰青色線裝外封；放大局部對比後，可辨褪色題籤及小字作者題署。右上為館藏籤。"
+          ],
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "cover-title",
+              "text": "醫話",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "byline",
+              "text": "惠美三白",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "kind": "shelfmark",
+              "text": "富士川本イ417",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 4,
+      "volume": 1,
+      "image_sha256": "81146a2496373f4f4ccc300cab85761ed1ff15818c893674c869466d2513f770",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p4",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "inside-front-cover",
+          "observations": [
+            "原封內面右上另有藍框藏籤，紙面局部蟲孔，無獨立正文。"
+          ],
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "shelfmark",
+              "text": "富士川本イ417",
+              "marks": [],
+              "uncertainties": []
+            }
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "observations": [
+            "題署及小兒條目起首，折口朱寄贈印。前數欄有朱印疊寫，欄側少量墨點不逕作句讀。"
+          ],
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "醫話",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02a",
+              "kind": "byline",
+              "text": "藝州惠美先生口授",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-dot",
+                  "form": "墨點",
+                  "position": "欄下",
+                  "certainty": "probable",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "州草形與朱印疊合，按可見筆畫暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "L02b",
+              "kind": "byline",
+              "text": "門人某筆受",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "heading",
+              "text": "小兒",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "小兒陰㿗狐疝ハ所謂水氣ノ經絡ニ附キ陰囊へ下ル者ニ難治附子",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-dot",
+                  "form": "墨點",
+                  "position": "欄左",
+                  "certainty": "probable",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "陰下一字、狐及囊上字被朱印或細損干擾。囊前依墨形暫讀陰；原假名へ照錄。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "或茴香甘遂ヲ末ニ〆服スベシ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "ニ下合寫形近〆。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "小兒燒炭或ハ壁土等ヲ食フ者輕粉白砂糖等分ニ〆細丸トナシ少ク",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小兒下一字火旁，候燒。ニ下合寫形近〆。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "服ス効アリ消疳或ハ紫丸ノ類ヲ用ユルモ亦佳シ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "消下一字旁近疳，末有連寫假名。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "小兒聤耳ニ獨聖散ヲ少ク耳中ニ入ルレバ黄水出ツ其兒ヲ横ニ臥",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "聤及「ルレ」連筆，依欄內墨形。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "セテ毒水ヲ去ベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "啞ハ本胎毒ノ上部ニ付テ成者アリ耳聾ザル者ハ治スベシ聾ル者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "body",
+              "text": "ハ不治ト知ルベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "stamp",
+              "text": "京都帝國大學圖書之印",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            },
+            {
+              "id": "L13",
+              "kind": "stamp",
+              "text": "705845昭15.9.5",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "黑橢圓登錄印，年號部與欄框相壓。"
+                }
+              ],
+              "ink": "black"
+            },
+            {
+              "id": "L14",
+              "kind": "stamp",
+              "text": "富士川游寄贈",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "摺口蟲蝕小孔及朱印疊字以具欄號的疑讀保留。"
+      ]
+    },
+    {
+      "frame": 5,
+      "volume": 1,
+      "image_sha256": "90d1cdef970476be1f66800155a2acefc6a90bc08ed91c53cc3993fb1652acf3",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p5",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "小兒數日瀉利百治不愈荏苒手足厥逆殞死先生真武湯一貼ヲ與テ",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "kana",
+                  "form": "欲",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「荏苒」草形候讀；殞旁小墨形近欲。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "治ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "痘瘡ハ先甘連軍ニ桔梗ニテ始終ヲ治スベシ惡症ニ至テハ吐下ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "取ベシ胸ニ毒結シ内攻スルハ大陷胸丸ノ類或症ニ隨テ白虎ナド",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "用ユベシ發毒ノ劑ニ旁證ヲ用ユルコト勿レ桔梗ハ發表スル功アリ",
+              "marks": [
+                {
+                  "after": 29,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "旁下一字近證，亦近参芪草形。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "初生湯藥ヲ投メ鼻ヨリ出ルハ甚惡証也葱白甘䏽各十一壯",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "甘下一字形近䏽、蔗，後有雙行小註；十一依圖。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "初生俔偎ヲ引カ如ク兩手ヲビリ〱ト動シ左ノ臍下ヘ引ツケル等",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「俔偎」前兩字人旁草形，留讀。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "ノ症ニ千金陷胸湯ヲ與ヘ紫丸ヲ兼用シテ速ニ治スルス凡毒胸中",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「紫丸」草體候讀，「治スルス」依可見欄。"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ニ附バ千金陷胸湯ヲ良トス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "胡黄連ハ能小兒ノ胎毒ヲ解ス又五痫ニ用ユルコト古書ニアリ今此",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "用字在裂隙旁，仍有外框殘跡；痫内筆候讀。"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "ヲ用ル効アル故多ク甘連ニ加フ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "margin-note",
+              "text": "傳寫之",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "R6 欄下右側細筆。"
+                }
+              ]
+            },
+            {
+              "id": "R13",
+              "kind": "margin-note",
+              "text": "誤未詳",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "R6 欄下左側細筆。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一條有界正文欄。R6 下雙行小註按圖獨立存。右頁靠左撕縫和上沿淡反字為紙況。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "婦人",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "問曰妊ノ惡阻ヲナスハ如何對曰男子一□ノ水氣子宮ニウケ經水",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 17,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "一下字遭裂罅，餘筆形近點。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "ノカタメニ留ル下モ經水順流セザル故上心肺下ニ留飲ヲ催ス因",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "テ因テ上下ノメグリヲ阻ツ故ニ心中懊憹吐食也",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄首「テ因テ」原有重起；第二字部不清。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "婦人帶下赤白ノ症其病根多ハ心下ニアリ三味瀉心阿膠滑石ナド",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヲ加ヘ與ベシ又化毒方モ佳",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "毒下近丸或方；佳後墨鉤。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "男女共ニ中年以上ハ腸胃中ノ積毒ニテ腹底如石ノ塊ヲナス又平",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "生舌上黄胎或ハ黑胎ヲ生ズル者アリ如此ノ人ニ新病加ル時ハ輕",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "病ト雖モ日ヲ引モノ是ヲ治スルニ二途アリ一途ハ其塊ヲ目的",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "トシ攻擊スル時ハ年來ノ固毒ヲ動シ反テ治セズ故ニ痼毒ニ拘ラ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "ズ新病ノ治療ヲシ行テ佳ナル者一途ハ其痼毒根治スベキ者ト",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一有界欄含篇題，淡色映痕依頁面註記。多處與界線相疊黑墨點需與板點區別，僅記字旁明確形。"
+          ]
+        }
+      ],
+      "limitations": [
+        "逐欄按固定館藏影像讀字，正文假名與漢字並存；欄旁訓、墨點及彎曲鉤筆另記。極細筆與補損按欄記疑。"
+      ]
+    },
+    {
+      "frame": 6,
+      "volume": 1,
+      "image_sha256": "ad04aaf3f50179d952a31f2442f7c0dd297aab590e45ffc60bf4bd9bfa6fbc06",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p6",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "診察セバ新病治メ後攻擊ヲ用テ佳ナル者",
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "婦人前陰ヨリ出ル者アリ輕粉劑ヲ用テ治ルコトアリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「出」形近虫；上縁引鉤形與界畫交。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "子癇ハ留飲ニ因テ生ス吐劑ヲ與テ効ヲ得ルコト多シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "婦人經水不順ハ多ク飲食ヨリ生ス故後白物汚物ヲ下ス者アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "子癇ハ妊娠中ニ發ス出産ノ催シニ因テ惡飲動ク産後ノ痙証似タ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "レ共其証異又胎中ノ子痛トモ云誤始メニ瓜蒂散ヲ用ヒ吐スル",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "痛右小字「云」。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "時ハ分娩スルコトアリ又症ニ隨テ千金陷胸ノ類或參熊ヲ用テ可",
+              "marks": [
+                {
+                  "after": 28,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "參熊兩字近形，第二字下田／灬點未定。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "妊婦惡阻飲食不下諸藥効ナキ者犀白丸ニ宜シ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「犀」候讀。"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "某内産後腫脹數日而呼吸促迫喘滿絶汗小水不通食不進諸醫誠為",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「誠為」末跨次欄。"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "必死辭去最後視之余與之以甘遂半夏湯上服而痰水吐出暫而瀉下",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "湯下左有墨鉤與紙損疊；上字候讀。"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "數急漸退衆皆愕然",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「急」形近息。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一有界抄寫欄。正文夾片假名，墨色小點分層，右首界上鉤另存欄註。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "一婦人平生便秘□動氣三年来頭部上熱不堪風寒耳邊生瘡痒而",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 7,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "中界印墨和損裂壓到「便秘」下一字。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "難忍為疔瘡與反鼻解毒湯苦黄散",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "疔及苦形近，供查。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "婦人陰門大腫者龍胆瀉肝湯得効",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "産后血暈ハ水氣失心不知人事者得吐愈又附子瀉心湯主之可",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "或失笑散兼用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "heading",
+              "text": "雜症",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "淨心誡觀經云四百四種病以宿食為根本三塗八難苦以女人為根本",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "膈噎不可吐二三十歳ノ人ニテモ患ル者アリ壯年ノ者ハ治入ルコト",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "入字形近ス，按圖留候。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "アリ然共吐劑ハ用ヒ難シ四十以上ノ者ハ多ハ不治",
+              "marks": [
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "蘿葉汁ハ大根菜ノ葉ヲトリ鹽ヲ攪シ一宿ツケテヨリ剉ニ搾テ其",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「攪」「剉」「搾」草形留候。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "汁ヲ絞リ用ユベシ將用之時前日ニ鹽藏スベシ此汁ヲ以テ豆豉ニ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一有界欄，含「雜症」篇題；近首欄折口黑印及黏污損一字，有透筆未入。"
+          ]
+        }
+      ],
+      "limitations": [
+        "逐欄按固定館藏影像讀字，正文假名與漢字並存；欄旁訓、墨點及彎曲鉤筆另記。極細筆與補損按欄記疑。"
+      ]
+    },
+    {
+      "frame": 7,
+      "volume": 1,
+      "image_sha256": "c848cb2805af770e6ef54434d6c9159681af44df70062a93a78dbf26c9876bca",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p7",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "代用ユルコトあり",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "猪牙皂莢ハ吐藥ニアラズ唾沫ヲ能出スモノ瞑眩ハ格別セヌ者",
+              "marks": [
+                {
+                  "after": 19,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ナリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "肺痿肺癰皆胃口ノ病膿血痰倶ニ肺ヨリ出ル者ニ非ズ胃中ノ留飲",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "ヨリナル處肺ノ字ニ泥ムベカラズ名目以テ疾ヲ取ス肺痿肺癰",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「取ス」草體， 取右下左筆較細。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "ノ名ヲ用ユルハ非今吐劑ヲ用ユルニ惡物粘痰皆胃中食道ヨリ",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "出ツ後世ノ諸論ニ迷フベカラズ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "藥毒一身ニ散漫スル時ハ熱アリ委中尺澤ヲ刺メ出血スベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "□逢ノ頭眩ニテ口中腐爛スルモノハ酢少ニ度々呑ムベシ凡砒毒",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 27,
+                  "kind": "kana",
+                  "form": "石",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "首字有門部，內畫候「關」；砒旁小字石，酢後少字確見。"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "ニ中ル者ハ白虎加連或冷水ヲ服メ佳ラフメントウヲ飲モ佳",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 26,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「ラフメントウ」依可見假名，字體略異。"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "桔梗ハヨク瘡腫ヲハリ出スコト甚妙咽喉痛等ニ用ユルモ亦然リ",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "裂紋穿過「ハリ」一節，未入字。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一正文欄。正文小點和末鉤保留，砒旁小墨「石」獨立記錄。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "咽腫ヲハリ出シ潰テ唾珠ヲ出スモ皆桔梗ノ主治桔梗ハ生者",
+              "marks": [
+                {
+                  "after": 21,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "珠形近沫；末字略遭損。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "新者ヲ用ユベシ乃苦更味苦シテ排膿湯ニモ此ヲ用ヒ瘡腫ヲ推",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「苦更」草形，乃旁紙防覆角。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "出シ膿ヲモメスニモ用ユ晒シテ色白者ハ其効少シ",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「モメス」照可見字形；晒類曝。"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "樺皮ハ德本ノ無尽藏ニ多ク用ユ道三モ此ヲ用ヒシコトアリ毒氣ヲ",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "サバク功アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "金匱胸痺緩急者薏苡附子敗醬散胸字當周字本草薏苡条下周痺緩",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "急偏者云云又大戟条下時珍曰云々",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "脹滿鼓脹一朝一夕ノ毒ニ非ズ故ニ此症解センノトメ必大熱ヲ生シ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "ト前畫近ノ；連詞原寫不順。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "或ハ譫語等ヲ發スルハ吉凶ノ界脹滿鼓脹絶穀小豆韮ヲ用テ治",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「韮」草頭近菲。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "スルコトアリ",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "仙人草口中ノ病ニ妙功アリ故ニ瀉心或ハ陷胸ニ之ヲ加用ユヘ",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「仙人草」下有小段空隔，與右欄句末之空白獨立。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一正文欄。折口裂紋過首欄；左末「仙人草」另起一段但仍在同一有界欄。"
+          ]
+        }
+      ],
+      "limitations": [
+        "逐欄按固定館藏影像讀字，正文假名與漢字並存；欄旁訓、墨點及彎曲鉤筆另記。極細筆與補損按欄記疑。"
+      ]
+    },
+    {
+      "frame": 8,
+      "volume": 1,
+      "image_sha256": "526862f94f9e376f62e93b58bd89508218b54513b686b9620f67d4f39f85f254",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p8",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "痔壁スル者五寳丹ヲ用テ治スル者アリ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "壁形近癖，也疑瘻。五寳按原寫。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "小便閉瓜蔞根ヲ細末トナシ每用二戔効ヲ得タリ",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "刪疑墨圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "根下墨線交圈，似圈刪，未定可否認作字。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "舌疽難治雖然有痛者可治",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "疽形近疸。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "吐血下血色黑者不可止鮮血者即可止灸命門得神効俗ニホリカヘシト云",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「シト云」同欄左端小續字。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "津液トハ唾モ小便モ皆津液和則溲トアリ亦唾トナル内經ニ云",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「溲」旁墨形似漫。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "膀胱津液之府トアリ一身順環ノ氣和則膀光ニ聚リ小便トナル以",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "膀下作光，依圖。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "上皆異名ニシテ本一液其環リ惡ドシバ水氣病トナル",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "惡後假名筆勢未定。"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "健忘ノ症ニ抵當丸ヲ投シテ佳ナルベシ金匱ニ喜忘者有畜血也云",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "々",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "頭汗ハ胸中ノツマル故結胸ノ類",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一有界欄，其中首欄及次末欄各僅一字，保留原欄。金匱下注與左緣裂紋可分辨。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "膈症ハ心下ニ累々トカサナリ拳ノ如リナルハ惡候ナリ又舌上□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 27,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "末字遭墨污及擦破，形近苔；「胃拳」前以字形分讀。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "色為班者亦同",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "脚氣衝心ニ控涎丹良",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "脱肛不愈ニ鼈肉ヲ食メ頓ニ愈後咳嗽ヲ發シ勞瘵ノ如ニ〆死ス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "肉前小筆較繁，鼈候讀。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "ル者アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "儒門事親ニ水病脉洪大者可治トアリ如此力アル脉ハ宜シ絃滑ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "脉ハ必急度アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "喘息不可與吐劑也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "青黛散主治口牙齒痛或腐爛出血",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "散後雙行較細原注另列。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "消石大圓主治下消膿並瘀血臍腹中積シ塊",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "感思散主治婦人經水不順時々小腹痛者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "margin-note",
+              "text": "立齋祖方治",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "L9 青黛散下右，小字齋、祖皆候讀。"
+                }
+              ]
+            },
+            {
+              "id": "L13",
+              "kind": "margin-note",
+              "text": "吐血衂血",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "L9 青黛散下左，小字。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一有界正文欄。兩條小字見「青黛散」欄中段；右末界板黑損跨原字，存一疑缺。"
+          ]
+        }
+      ],
+      "limitations": [
+        "逐欄按固定館藏影像讀字，正文假名與漢字並存；欄旁訓、墨點及彎曲鉤筆另記。極細筆與補損按欄記疑。"
+      ]
+    },
+    {
+      "frame": 9,
+      "volume": 1,
+      "image_sha256": "de7befbc0fd78c5819213d92d6445a55f54529449ec7dc836ab8d37cff1b7e68",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p9",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "左金丸小兒咳嗽ニ妙蝙蝠ノ黑灰亦同之",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "某者齡三十許去年帰自東武以降項背強直不能回顧怳如木偶人起",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "居動靜皆廢加之背肋牽痛右脇下生核腫如伏卵扣之不堪痛楚衆医",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「牽」似麻下毛，扣旁也似扪。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "治之無寸効余以為他年肉毒所傷渠自謂在府寒中賭食猪肉再三遂",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「賭」近嗜，保留可見貝旁形。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "至斯患乃恐中肯綮與陷胸湯下之數回次或用桔梗白丸吐下之恒用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "國木湯加土茯苓數升全瘥余恒以土茯苓解肉毒腫故加之",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「國木」草形近國朮。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "某者三十許六年以前患便毒腫醫治之雖膿血少出平時不以憂人膿",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "kana",
+                  "form": "年",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「憂人」草形直接錄，首段年為右側小字。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "血出而平愈爾後兩脚麻痺行步艱難眩暈噫氣動悸加之氣欝冒如酒",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「眩暈」兩字草形候讀。"
+                }
+              ]
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "狀正穀自不食朝多以蕎麥粟米代正飯終日餒也臥寢薦褥醫無寸効",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "終日後單字近餒／尉。"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "余與小柴胡湯間用紫圓或控涎丹吐下留涎白沫痰減半年餘而諸症",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "全瘥",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一有界欄。開頭藥方名與下句有意留白，正文保留。R7 年字在右側小註。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "妙境寺内三支寺内女二十許每月經水進退不調必經水之前腰腹",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "kana",
+                  "form": "歳",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首欄尾折口有積墨，腹後無可辨字。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "急痛不能俛仰兼之寒熱胸滿恒怏々不樂乃小柴胡湯加枳茯與之數",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "日而四順消塊丸兼用之",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "小兒痘後顔色痿黄吐乳紫圓三丸日三服",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "黄前字形近痿與痰。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "一婦其夫ヲ嫌ヒ外夫ニ通ス其事露顯シ大ニ耻テ外夫ト倶ニ密ニ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "〔略錄〕其婦大々下利吐逆シ色青煩躁悶亂シテ既",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "本欄首段辨為刻意服毒，保留原欄位置與病況敘述。"
+                }
+              ],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "ニ危篤ノ証ニ至ルト云共終ニ死セズ是全ク吐下ニ囚テ毒拔ケタ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "囚形近因。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ル故外夫ハ咽ニ下テ暫時ニシテ死ス",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "渇症ニ蝸牛水ヲ飲シムルコトアリ因茲今渇証ニ蝸牛ヲ黑燒ニ〆用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ユ効ヲ得ルコト多シ渇症ニ蝸牛水ヲ飲シムルコト急救易方ニ出ツ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "先蝸牛ヲ取リ大器ノ中ニ入置バ皆角ヲ出シ口ヲ張沫水ヲ吐出ス",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一有界正文欄。L1 歳小寫。L6 首按原欄保留略錄標記，後接病例病況。"
+          ]
+        }
+      ],
+      "limitations": [
+        "逐欄按固定館藏影像讀字，正文假名與漢字並存；欄旁訓、墨點及彎曲鉤筆另記。極細筆與補損按欄記疑。"
+      ]
+    },
+    {
+      "frame": 10,
+      "volume": 1,
+      "image_sha256": "e6dcda00dd42becb7c669df6df94a325c77d65bd35d72d3d7e6a301b66ade87b",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p10",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "此水ヲ取テ病人ニ與フ然レ共容易ニ得難シ故予是ヲ考テ蝸牛黑",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "灰ヲ用テ末トナシ渇症ニ飲シム至テ妙効アリ方ヲ秘シテ三國散",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "ト名ツク",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "本欄下雙行細字獨立錄。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "問曰一病夫二三年頭面及兩手大ニ掉ヒ腹部飲食如常無餘症二便",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "能通此証如何余曰此証後世所謂病在絡者也金匱ノ防已茯苓湯ヲ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「已」候己，鉤末低。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "用ルコト日ニ五貼速ニ治スル者アリ此湯ノ主トスル處ハ四肢甚々",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "動者是也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "霍亂ハ夏月ニノミアルニ非ズ四時トモニ脉浮數ニ〆吐瀉スル者",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "ヲ霍亂トスベシ此症每時小兒ニアリ大抵理中湯可",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "産后□癖ノ症治シ難シ初桂枝烏頭湯ヲ用ユ前芥湯ヲ長服メ効ア",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 2,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "癖前字疒旁候痃，前下一字似芥或胡。"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "リ或ハ輕粉劑ヲ投メ効ヲ取者アリ能々工夫スベシ",
+              "marks": [
+                {
+                  "after": 13,
+                  "kind": "kana",
+                  "form": "モ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 22,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R12",
+              "kind": "margin-note",
+              "text": "莊子則陽篇原",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "kana",
+                  "form": "ニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "kana",
+                  "form": "テ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "R3 原假名同界較細，原字形近因。"
+                }
+              ]
+            },
+            {
+              "id": "R13",
+              "kind": "margin-note",
+              "text": "三國散名",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "ト",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一正文欄。R3 左右雙行細書獨列；右側「前芥」候讀與夾墨斑分開處理。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "一婦人乳岩腫起者アリ予夢ニ或人来リ告テ云當歸羊生姜羊肉",
+              "marks": [
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "方名跨末行，當下字形近飯，第一羊或芍。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "ヲ用ユベシト於是予此湯關逢或梅肉ヲ兼用シテ大膿血ヲ發出シ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "關逢首字門部內墨不定。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "日ヲ逐フテ平愈セリ羊肉ハ今牛肉ニ代用テ佳",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "水腫病急汗出ルコト多ク或急ニ水ヲ下スコト多ク或ハ急ニ腫減者ハ",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "反テ惡候三四日ヲ過サズシテ死スル者多シ數下之俄ニ大下利",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "原寫彎曲鉤筆",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "ヲナシ腫氣急ニ窮ルト云共死スルハ譬ハ盆中ニ泥水ヲ滿シメテ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "窮右下近溺字末弓。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "是ヲ傾ルガ如シ一度ニ急ニ覆ス時ハ反テ器ノ底ニ泥滓ノコル是",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "ヲ漸々ニ囘リ傾ル時ハ泥滓モ水ト倶ニ殘ラズ流レ出ル也水氣ヲ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「囘」形近囿。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "治スルモ亦如此緩々ニ少ク下シ或ハ徐々ニ汗ヲ取ル時ハ反テ能効",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ヲ投ム必急々攻ムベカラズ病殘テ不治",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「投」近取；急下長點為覆寫。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "金匱水氣病論曰水病脉出ル者ハ死ト云へリタトヘバ水ニ溺レタ",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "墨傍點",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一正文欄。第一欄折口破洞近下端，藥名保留草形候讀。水病譬喻保存跨欄讀序。"
+          ]
+        }
+      ],
+      "limitations": [
+        "逐欄按固定館藏影像讀字，正文假名與漢字並存；欄旁訓、墨點及彎曲鉤筆另記。極細筆與補損按欄記疑。"
+      ]
+    },
+    {
+      "frame": 11,
+      "volume": 1,
+      "image_sha256": "0194ffb1e258d119868f2ea3f0ddf3893ef0540f3a2ed64a63d9e669ebc456c3",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p11",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ル者ノ如シ生氣アル者ハ沈シ既ニ死スル時ハ忽浮ブ水病ノ脉モ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「死スル」後是「時」的近井形略字，左面同形。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "此ノ如シ其人元氣衰ル時ハ脉自ラ浮出元氣衰ヘザル時ハ脉沈微",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「時」原為近井形的略字，位置按圖。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "之故ニ水病ノ脉浮滑ハ凶沈實者吉",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄末曲線從「吉」下延入空白，用途未定。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "大酒後吐下シ或ハ心下痛者葛根黄連黄芩湯有奇効",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "腋臭及聾耳出膿者ハ皆胎毒ニヨルト知ルベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "下後心下痞硬不能食者外臺茯苓飮食良",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "肺癰ハ肺藏ニ癰ヲ生ズルニ非ズ膿血ヲ吐メ胸中痛者並劑ニ白州",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「並」左下有小點及短線，欄末「州」末筆接近欄框。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "散ヲ兼用スベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "阿仙藥ハ吐下共ニ止ル者",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄末有小墨點和曲線，曲線用途未定。"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "雀目ニハ苓桂术甘加車前子ヲ用テ良",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "縮砂能酒毒ヲ解ス酒中ニ之ヲ投ズレバ忽チ水トナル又食毒ヲ消",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄末「消」與書口蟲損重疊，接 p0011L01「ス」。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "右起十一欄。正文及欄線旁有多個黑褐小點，其中混有跨欄線的蟲損或污漬。用途未定者見各欄註。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "凡吐劑ヲ用ハ朝五ツヨリ四ツ時ニ至ヲ佳トス下劑ハ夜臥ニ臨テ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「至」後兩字細小，候「ルヲ」。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "用ルヲ佳トス利水ノ劑亦然リ夜ハ安臥メ人氣下行ス昼ハ氣サワ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「亦」右見墨點。「臥」後暫依字形錄「メ」，候「シテ」。"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "ガシク食事等ノ混雜アリ故ニ臨臥ニ用ル時ハ能通利ス",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「臨」右及「臥」左下有小圓點；「時」原為近井形略字。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "小兒ノ病恒〱食物ニ好惡多ク或日々ニ肉脱シ惟腹脹滿スル証ハ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「恒」下細長重複符記作「〱」。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "不治〱按ズルニ此症ハ腹中膏膜ノ腸胃ムシ立ニヨツテ日々肉脱",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "憔悴シ腹ノミ脹滿シ或ハ食物ニ好惡アリ是ニ由テ腸胃ノ毒ヲ駆",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "リ或ハ腸胃ノ膏膜ニ過タル處ノ津液ヲ絞リ取ル藥ヲ用ルニ宜シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "消痛湯ノ如キ方皆津液ヲ逐フノ劑",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「痛」候「痞」，欄末「劑」下有長曲線。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "常ニ大食スル人俄ニ身体强直シ半日許或一日モ不遂者モアリ此",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「遂」的辵旁有筆畫重疊，候「甦」。「食」下一字右側有黑色擦痕。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "証藥スベカラズ惟飮食ヲ減スル時ハ必自愈ユ",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右起十一欄。首欄「ス」承右面末句。裝訂處下端及書口的黑褐色痕跡另記。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 12,
+      "volume": 1,
+      "image_sha256": "718f84a0689b3678c7870d2cc6146a5a2247b05a9c4d6d2ddbe4ad6cfeb2dae4",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p12",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "一身重身六月小便頻數足微腫猪苓湯",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "第一「身」有墨線斜經，右側另疊小墨筆疑「書」，實作塗改情形照記。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "有十一框欄。第一欄有墨字，第2–11欄只見反向淡字及空格，紙右上折紋、近書口蟲蝕與空格留在影像。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "heading",
+              "text": "惠美先生湯丸散方",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "blank",
+              "text": "",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "衂血不止諸藥無効者三黄湯加荊芥二錢百發百中",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "閬逢丸一切治瘡毒痛毒附骨者",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "即甲字化毒丸方畧",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「閬」中門框筆畫疊，方名照見形。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "一本云閬逢丸主治一切瘡毒或下疳附骨沈痼毒者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "雄黄辰砂乳香亂髮穿山甲白蕎",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "七錢五分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各十三錢七分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "十一錢二分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "十一錢五分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "十一",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末「蕎」候「薑」，藥量夾寫並保留續欄。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "錢三分牡丹十八錢生人乳八錢右糊丸朱砂爲衣砂糖湯ニテ送",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "下先生曰服後瞑眩其人煩渇與黄連白虎湯日々蒸熱或嘔者温",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "服酢少許",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "服",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "服右有同形小補字，左側短斜筆功能未定。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "寶箏丸治狂乱妄語妄行或失心之形者",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "無尽藏",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "箏候篋。框內褐裂在「藏」與「治」間，與字線顏色異。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "雄黄乳香朴硝石芒雲母金砂辰砂水銀",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各一錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "二錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「朴」候「皮」；「芒」上有草頭。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一框欄，第二欄空白。藥量等細字連結原欄並維持雙行先右後左，小記與正文筆徑有別。書口蟲損、透字不混入本面墨字。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 13,
+      "volume": 1,
+      "image_sha256": "417a0e25ab5d3aec7d0c999719341edf43355d867b1eaeb5fc4d3ae7677ae1f6",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p13",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "鉛丹右九味爲丸毎夜服一丸",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "各一錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "輪音丸治小兒疳",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "輔",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "鷄卵輔音見礼記",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "輪右有小字候「輔」；末註疊小字，「礼」存疑。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "蝸牛一錢鷄肝八分乾漆八分葛根粉地黄右五味糊丸",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "small-note",
+                  "form": "各一錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "眞珠散治小兒一切五疳病",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "葛粉一錢鷄肝蝸牛一箇右三味爲丸",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "三錢焼",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "鉄粉玄龜丸治心下痞硬胸動治心下痞",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "此方一名鉄氣丸",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "按之痛",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "恐有脱誤",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄尾夾寫「按之痛」旁見「虚里」小字，墨圈可見，疑與校記相聯。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "瀉心散鉄粉同上右合糊丸",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "十錢方見後",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "鷄肝丸治小兒疳",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "亦名輔音丸",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "生鷄肝大黄右二味爲細末丸",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "各等分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "白兎丸治婦人血塊男子下部有塊者兼治積少腹强痛",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "大黄硝石三稜右三味以酢煮硝石内二味爲丸",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各等分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一欄。半葉內多細字配方註記依原欄相連。第六欄末的墨圓清楚，原功能似另起小注，原位置保留。框邊褐點與書口蝕洞不作正文。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "如神丸治赤白痢後重甚而痢邪益劇者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "大黄黒豆大戟黄芩右四味爲細爲丸",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "各十錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "一本有甘遂牽牛子",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "黒丸子治小兒胎毒發狂搶搦結胸令吐下",
+              "marks": [
+                {
+                  "after": 17,
+                  "kind": "small-note",
+                  "form": "又名黒藥",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「搶搦」筆疊，首字存疑。"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "龍葵霜灰一錢輕粉五分巴豆三分右爲丸或蜜丸亦可",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "天刑丸治癩水面白色赤尤見其証者",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "赤後近形「尤」，候「尤／左」。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "大楓子苦辛甘草大黄右五味糊丸朱砂爲",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "連皮十五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "雷丸",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「雷丸」寫在欄側，後見小墨圓。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "衣",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "毎用自五分至一錢前劑葛根加金木",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "夾註末「金木」存疑。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "生人乳天刑丸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "於前天刑丸一劑中加生人乳",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "small-note",
+                  "form": "一錢五分毎用五分荊防敗毒散下",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "羅不女牟土字主治一切口中痛者或舌爛痛牙齒痛",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "方名似音寫，土以下有褐色裂痕，候「士」。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "芦薈一錢没藥一錢明礬八錢煉蜜四錢右焼酒一合之中入四味",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一欄。雙行夾註列在各字錨；左二欄斜黑裂紋與前後幅蟲蝕位置相應，不作劃刪。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 14,
+      "volume": 1,
+      "image_sha256": "cf874c7f474d91c6981a600282a91f7bab5549af363b168098fb4ebc2d591a57",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p14",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "攪含之",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "天効散治諸湯症",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「湯」形右部墨濃，候溫。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "蝸牛霜香附子右二味白湯送下",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各等分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "朱明散治懐妊之伏水燥屎",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "大便秘者常服之",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "方名首字下部似木，留「朱」。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "大黄十錢蕎麥五錢右二味爲末",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "梅菜漿方治久年心腹痛有塊者",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "菜與藥形近，照圖留疑。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "苦鹽梅酢苦酒右三味合以九合煎爲三合七日間服尽",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "kana",
+                  "form": "ニガリ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各三合",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "以黒便通爲",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "度",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "石中黄散丸治水腫呼吸促迫小便不利",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "氣道水飮動氣胸中氣滿及水氣脹",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "蛇含石鉄粉禹餘糧右三味糊丸",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "各十錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "惠計美寫右年方",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "紅毛人以此方治古疽口主治諸瘡成潰而腐膿者或膿成瘡口未穿者好除腐長肌肉血熱穿破腫㗋頭□",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄首顯「惠計美寫」但「寫」候「弓」。夾註雙行，左行末數字受書口蟲損；「口」近空心形，功能不確。"
+                }
+              ]
+            },
+            {
+              "id": "R12",
+              "kind": "marginalia",
+              "text": "一本云婦人如敷豆干或妊娠中服此散可",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「如敷豆干」候「如敷卓干」，末見「可」下長曲線。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "十一正文欄。框頂小墨另列，末欄為雙行細註，移位依右左欄次。瀝墨或褐點與背透分記。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "膿之功最速也或諸瘡潰破腐肉深遠者加于洗藥或口舌瘡齗爛等和調漱藥用之最有奇功又陰毛虬竭虫其治",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "雙行細墨接右面末欄；右子欄至爛、左子欄自等至治。虬竭疊墨存疑。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "白蜜七十錢酢緑青石膽一錢枯礬五錢右先酢ヲ煮",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "三十五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "二十九錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "蜜ヲ入粘タル時三味ノ末ヲ入和ス",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "一方用蜜百錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「時」為井形略字。"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "大陷胸丸痘瘡内攻或胸中留飮",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "大黄杏仁八錢芒硝甘遂四錢右四味爲丸",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "十二錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "十二錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "京都鳥羽姫藥治舌疽山出昆布鹽梅巴豆",
+              "marks": [
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "焼存性各二錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "small-note",
+                  "form": "焼存性一錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "枯礬二合右四味爲末摻口中患上",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "蝸牛油治一切痛者一本治痔蝸牛",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "small-note",
+                  "form": "大者五十箇",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "右以清油煮以至膏爲度毛綿漬痛處敷之",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "ヘリフス黄柏丹右水ニテ解付",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「柏」木旁右筆受裂，候「栢」。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "蒸藥温飩粉右焼酎ヲ沸シ其内ニ入攪セ布ニ包ミ腫痛ム處",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一欄。首欄細雙行按右後左讀，欄末入書口蟲蝕。痘瘡為方名後的古症名，該段只見用藥史料。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 15,
+      "volume": 1,
+      "image_sha256": "d3ce1537546be41608f26b827434154e2a62f329e6583a875816cf1ae7ea44ed",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p15",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ヲ洗フ妙効アリ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "奪命丹治胞衣不下而攻心々胸痛",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「心」之後有細斜的重複符，記作「々」。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "附子牡丹二兩干漆一錢將軍一兩右四味爲末温湯服之",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "small-note",
+                  "form": "炮半兩",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "治痘餘毒入眼成星者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "龜屎末上茶末右日三白湯送下有効",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各木分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "用量小注的木形字，候「等」或「木」。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "三國散治渇極秘妙方也",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "右一味爲霜日一錢朝五分晩五分",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "鹿胎散治婦人産后口中傷爛而痛者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "鹿胎右一味爲霜毎用八分或一錢",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "術出丸治心下痞鞕心煩喘渇心悸不飮食狂驚健忘大便不通喜悲",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "行草字形如「術」，方名候「朮出丸」。"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "傷者一名玄龜丸",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一框欄，漢文處方夾若干小墨字；正文末有紙裂。古病名及傷後觀察照原文留存。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "苦参大黄等分右爲末糊丸",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "金屑丸治停食諸毒或火毒一切毒",
+              "marks": [
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "酢ニテ解キ付",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "small-note",
+                  "form": "一云治大小便不通痢病心痛",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "金礦石百草霜雄黄辰砂金箔十二枚",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "各十五錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "二十錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "small-note",
+                  "form": "一錢半",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "右細末爲丸毎用二十粒或三十粒",
+              "marks": [
+                {
+                  "after": 14,
+                  "kind": "small-note",
+                  "form": "宜細丸此方惠美家秘中",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "金屑丸硫黄菊鉛石百錢葛粉五十錢右三味糊丸",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "百五十錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「鉛」候「銘」，觀察墨旁形。"
+                }
+              ]
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "又方菊銘石一兩硫黄一兩伏龍肝二錢班四錢金箔六枚右五味",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「班」右部王旁，候斑。末至底邊。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "止血妙方土龍右手足腸ヲ去リ能洗ヒ腹中ニ新紅花ヲ填滿シ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "芹ノ白根ヲ以テ縫合其上ヲ苦竹ノ皮ニテ包シ又其上ヲ芹ノ白",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "根ニテ三處結ヒ土器ニ入レ小キ青石ヲ枕ニ〆霜ニスル也切疵",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「枕」後見片假名形近「〆」，照形存疑。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "突疵血不止者此藥ヲ上ニ之右上ニカク時ハ血止ムコト至妙",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「上ニ之」疑疊筆；「時」原井形略字，末長斜筆功能未確。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "豆豉製方黒豆ヲ煮テ盆上ニ稿ヲ布キ其上ニ青蒿ヲ敷其上ニ豆",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "十一欄。末欄續下幅；框側黑點及朱褐蟲損、空白淡反字各按影像位置判定。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 16,
+      "volume": 1,
+      "image_sha256": "8375f18ee5fe7003c2416c699d9f39d70ba450c967a1e20ff6774b37f56a69d4",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p16",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "body",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "ヲ攤ケ置キ密室ニ貯ヘ三日ヲ經テ日ニ曝シ乾シ青蒿ヲ去リ豆",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "ヲ水ニテサツト洗ヒ桑ノ葉ヲ布キ日々ニ曝シ毎七日桑ノ葉ノ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "新キ者ニカヘ五十日ヲ經テ收テ瓶ニ貯ベシ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "治諸渋眼鷓鴣等不効兼治雀目奇効",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「鷓鴣」二字依字形暫錄，右邊細筆不明。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "木賊石決明右大棗二錢煎汁取毎用六分日三",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "各焼亦分細末",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末「三」右旁似二短筆，功能未明。"
+                }
+              ]
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "拔毒膏痘瘡乾枯者糜爛者",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "雄黄カタベニ右等分堅キ時ハ水少シ加ヘ付之",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原「時」似「件」的簡筆，依同書詞例讀。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "茯苓飮主治腫滿小便不利者郁李仁檳榔茯苓白术甘",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "遂橘皮一錢半右細末毎服一錢姜棗湯調下一合干姜大棗爲",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "small-note",
+                  "form": "各二錢",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "煎湯用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "治癲狂不止得之驚變極者用瓜蒂散五錢毎服一錢井花水調一錢",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「錢」末筆與紙損相疊，暫依仍可辨的左上橫筆及同欄原簡形錄。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "正文右起十一欄。R01承前幅左末；R09、R10間孤立墨點不附字，可能污點，未編入句讀。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "body",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "投之即大吐後睡熟勿令人驚起即効",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "又方苦参丸治癲狂發作披髮大叫欲殺放火踰垣上屋用苦参爲末",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "蜜丸如梧子大毎服三五十丸煎猪心湯下温水亦良",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "少小乳食呕吐諸藥蚘藥不効者白豆砂仁右等分爲細末毎用",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "一分白湯下日三奇効",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "靈砂丹少小痰喘馬脾危急驚搐瘈瘲大人中風痰喘危急此方奇効",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「搐瘈瘲」三字草寫，依原可見筆畫暫錄。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "南星泡半夏泡巴豆全蠍朱砂",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "kana",
+                  "form": "去殻酒煮乾一二　左:次各五錢",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "kana",
+                  "form": "一半入末一　左:半爲裏衣各",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "兩處均是細字雙行。"
+                }
+              ]
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "三錢姜蚕輕粉少許右爲末水和丸如粟米大毎一次三丸",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "炒七分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "如驚風者金銀湯ニテ下ス其餘ハ姜湯ニテ下ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "痘疹目ニ入タルニハ〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 9,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            }
+          ],
+          "observations": [
+            "正文右起十一欄。L01接右末；L07兩處雙行小字依右、左順錄。L10－L11有範圍明確的略錄，請按來源面欄定位。"
+          ]
+        }
+      ],
+      "limitations": [
+        "L10保留非操作性的段首，L11保留原欄定位。"
+      ]
+    },
+    {
+      "frame": 17,
+      "volume": 1,
+      "image_sha256": "c13c56d467df6c32e3eee3a8e462cc35261e0fdaa684dcc73994b95ab287ce17",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p17",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "〔略錄〕其餘大人小",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 0,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "児ノヤニ目突目ニモ良ナリ〔略錄〕",
+              "marks": [],
+              "uncertainties": [],
+              "restricted": {
+                "offset": 12,
+                "marker": "〔略錄〕",
+                "reason": "歷史材料的操作細節局部節略"
+              }
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "小児ノクサハ多ク肥タル児ニアリ其証常ニ總身頭上ニ必ニ瘡ヲ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "發し時々痰喘アリ疳冷ノ如ク乳母□サトミタル者ヲ食スレバ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 15,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「乳母」下字迹衰，候似。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "種々ノ症アリ煩し或ハ大便通ニ難キヿアリ此証丁子散ヲ用ユ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "べし紅花升麻鬱金連翹青木香各中大黄大木香小",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "丁子小桔梗中甘草少右加振出し一日一服此方丹毒痘毒諸瘡",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「加」「振」前筆畫待核。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "癖痰驚風等ニモ良",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "小児噦山梔子桔梗莪术右三味等分煎服ス此証多ハ死ス",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "恐ルべし",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "小児自汗アルハ痼ヽ黄栢浮石等分右為末服",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「痼」候「疳」，末端蟲損穿過末、服附近。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "版框內十一物理欄。多處點狀墨痕與蟲蛀混雜，未判句讀者按行留記；左下蟲損接近末欄，但字大多可辨。",
+            "第 1 欄起承前幅左面末段；與同一處置相關的具體內容節略，保留病況描述及第 3 欄起的新條。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "小児髪中ニ發出スル瘡ヲカブト瘡ト名ク愈た後痕の殘ルモノ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "痕後數字近蟲損，留「の殘ル」為暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "竈臍墨ヲ胡麻油ニ和しヌルべし",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首二字可能是竈臍；墨字清楚。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "小児俯ケニ眠臥スルヲ好ム者ハ久ク愈",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "少",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "reference-mark",
+                  "form": "小三角",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "久下片假名暫讀ク。愈字右上有作少形的小字，左側另有三角形細筆。"
+                }
+              ]
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "小児目中動毎ニ黒玉左右ニヨル者アリ肺疳〻章門ニ灸スべし且",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「動毎」筆形近重疊。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "肺疳ノ薬ヲ與フべし",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "小児腹脹困ム者ハ半夏麴右一味為粉以酒送下",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "小児三四歳不得歩行腰脚不利ハ肝疳ヽ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "五加皮虎骨桂枝地黄当歸防風川芎茯苓右等",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "分為末蜜丸煉丸一日十丸",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「煉丸」擠筆，右欄下可回圖。"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "小児気分悪ク見ヘテ常ニ啼易クヅレツリ者もアリ此児常ニ甜キ",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小段擬「ヅレツリ」，中墨略有紙損，依形存疑。"
+                }
+              ]
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "物ヲ嗜ムべし檳榔一味為末是程ニ丸大年ノ數切々用テ佳",
+              "marks": [
+                {
+                  "after": 12,
+                  "kind": "source-circle",
+                  "form": "原寫實心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「是」前著墨實點，與本書其他小墨點區分。尾「丸大」待覆。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "左面首欄後半有沿縫蟲損，最左欄可見清楚實心墨點。空欄底部所見淡字為透背。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 18,
+      "volume": 1,
+      "image_sha256": "49186cdd551b9a5a38d091dcdb9bc24e3cc6928f446f933d66eeac52ec045db0",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p18",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "小児淋疾浮石為末是程ニ丸し五七粒白湯送下",
+              "marks": [
+                {
+                  "after": 8,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「浮」上端蟲蝕，按殘筆暫讀。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "小児乳ヲ吐出哽者半夏甘草桔梗苦辛丁子乾姜等分",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「出哽」前蟲道，末句「苦辛」留疑。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "右為末是程ニ丸し度々用ユ",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "小児疣ヲ生ズルハ疳ノ徴ヽ胡麻花或ハ葉ヲ採リ疣ニ擦付べし",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "疣第二次的後段筆旁有墨滴，尾假名局部被覆。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "小児鼻ヲセヽルハ脾疳ヽ五倍子アカザ胡桃仁甘草",
+              "marks": [
+                {
+                  "after": 22,
+                  "kind": "small-note",
+                  "form": "各等分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "右為末是程ニ丸し年ノ數切々用ユ",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "小児無由メ色悪ク瘠衰ルヿアリ浮石為末是程ニ丸し切々用",
+              "marks": [
+                {
+                  "after": 18,
+                  "kind": "source-circle",
+                  "form": "原寫空心大圈",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「無由メ」末小字似「メ」。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "べし一日五六度",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "kana-body",
+              "text": "小児腹泄久不止ハ疳ヽ猪苓二分木通一分防已二分甘草小罌粟",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "kana-body",
+              "text": "穀一分白术一分茯苓香附右為末用",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "small-note",
+                  "form": "分一",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "穀依底本形，香附後分數罅墨。"
+                }
+              ]
+            },
+            {
+              "id": "R11",
+              "kind": "kana-body",
+              "text": "小児腫者ハ丁香連肉橘皮亦分右為末用",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "左下被蟲道穿過，連肉後及「亦分」讀法待核。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "四處空心圈位於丸劑大小的文字語境，按原形另存，沒有當成句讀或補大小值。兩近圓墨點依圖保留，蛀孔另效。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "kana-body",
+              "text": "小児不飲乳小便不利葱白二戔水煎服一日三度大妙方也",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "日、三近破孔，戔按原形照錄。"
+                }
+              ]
+            },
+            {
+              "id": "L02",
+              "kind": "kana-body",
+              "text": "小児舌ニ瘡ヲ生ル者葛根粉蒲黄右為末揚舌上下",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "揚候摻。"
+                }
+              ]
+            },
+            {
+              "id": "L03",
+              "kind": "kana-body",
+              "text": "又南星ヲ末トしウスノリニ解キ男ハ左女ハ右ノ足心ニ張ルべ",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "kana-body",
+              "text": "し舌脂退ク時ハ止薬",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "舌後字似脂，或作腫。"
+                }
+              ]
+            },
+            {
+              "id": "L05",
+              "kind": "kana-body",
+              "text": "治頭瘡經年不愈",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "kana-body",
+              "text": "鹿耳草糯米右二味胡麻油調塗之",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "ユキノシタ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "各等分｜燒存性",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "small-note",
+                  "form": "胡麻油代キルトガ｜ルヲ益佳ナリ又加",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "胡麻油後分兩行，內容末尾未清楚；以附記保存原形。"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "kana-body",
+              "text": "曼陀羅花",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "黒灰炒",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "kana-body",
+              "text": "一斤金丸鐵砂六十目硫黄四十目三神散三十目当歸川芎白术",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末白字上蟲損，術下小畫弱。"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "kana-body",
+              "text": "各七戔",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "kana-body",
+              "text": "一斤金鐵砂三十目黄栢二十目蕨粉十戔右細末",
+              "marks": [
+                {
+                  "after": 20,
+                  "kind": "small-note",
+                  "form": "三味",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "kana-body",
+              "text": "治小児驚風奇方",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "small-note",
+                  "form": "古益家秘方",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "頁左側「驚風」旁蟲道，仍可讀出驚風。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "左面「糯米」及後方有雙行，讀序右列先、左列後。鹿耳草旁有單列訓讀。內緣有複處蟲道。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 19,
+      "volume": 1,
+      "image_sha256": "59e174f1b327b8c4c14b918f105365173d3c987d8ed2b54684c59f30e18597e9",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p19",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "kana-body",
+              "text": "靈天蓋右一味末四五分白湯送下",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "本幅右緣第一欄中段經蟲蝕，末、四近缺口。"
+                }
+              ]
+            },
+            {
+              "id": "R02",
+              "kind": "kana-body",
+              "text": "黒豆鷓鴣菜湯治小児久嗽不止或卒攻胸如喘急□不能息或吐食",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "source-stop",
+                  "form": "句旁小圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 20,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「急」後字末細筆不全，形或「噎」，留疑。「鷓」旁形簡寫，按同頁藥味欄校字。"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "kana-body",
+              "text": "吐痰甚者吐血衂血蛔虫等數用有効",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "衂的血旁右筆若刃，依所見。"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "kana-body",
+              "text": "鷓鴣菜蜀椒檳榔黒豆炒橘皮甘草生姜",
+              "marks": [
+                {
+                  "after": 16,
+                  "kind": "small-note",
+                  "form": "或去甘草｜加楝子",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「生姜」下以右至左兩列小字附記。楝的木旁右部細線淡。"
+                }
+              ]
+            },
+            {
+              "id": "R05",
+              "kind": "kana-body",
+              "text": "右七味水煎",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "kana-body",
+              "text": "脾疳湯治小児脾疳腹滿身体倦卧愛喫泥土或大便易泄常好温食",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "脾疳同欄出現兩次，第二字在疾旁內。"
+                }
+              ]
+            },
+            {
+              "id": "R07",
+              "kind": "kana-body",
+              "text": "人參二分白术陳皮訶子茯苓使君子丁子五粒",
+              "marks": [
+                {
+                  "after": 10,
+                  "kind": "small-note",
+                  "form": "各二分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "small-note",
+                  "form": "各二分",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "劑量小字有旁行。"
+                }
+              ]
+            },
+            {
+              "id": "R08",
+              "kind": "kana-body",
+              "text": "右水煎灸章門日四五十壯",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄下近蛀點不列標點。"
+                }
+              ]
+            }
+          ],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "正文止於第八欄。第九至十一欄見界線，沒有本面正文，局部淡反字為透背；版框與書口可見蟲道。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "blank-grid",
+          "lines": [],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "空白有界欄的紙面。內側外緣皆有蟲道及點孔，淡灰痕未形成正向書字。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 20,
+      "volume": 1,
+      "image_sha256": "b9e4dac04056d95c3b3cf4b7ee1fb58184d31792e82eb1211cba325394a49e9e",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p20",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "blank-grid",
+          "lines": [],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "有界欄的卷尾空白葉，書口及下部見蟲蛀與點孔。沒有見到正向墨字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "blank",
+          "lines": [],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "卷末無界欄的空白葉，邊角與中下部有蟲蛀及斑痕。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 21,
+      "volume": 1,
+      "image_sha256": "d63ec4a0955dae68c2e5fc2015bc69afa1bda326188e1740d9e7c57b54d12416",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p21",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "blank",
+          "lines": [],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "末葉，無界欄。書脊及右邊緣可見蟲道與穿孔，散布的褐色細痕未成書字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "inside-cover",
+          "lines": [],
+          "observations": [
+            "本面依右至左讀，正文大字假名保存；假名旁注僅在可與正文分離時另記。",
+            "封底內側有淡色折邊及貼紙，接縫與書脊附近蟲蝕，無本面書寫。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 22,
+      "volume": 1,
+      "image_sha256": "6565ebf49f006b73c121c15da7b9b9dba34931fe4fd09177e129ac265264fe9c",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00001224/canvas/p22",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "back-cover",
+          "observations": [
+            "灰青色外封底，有線釘、磨痕和蟲蝕，未見可辨本面文字。"
+          ],
+          "lines": []
+        }
+      ],
+      "limitations": []
+    }
+  ],
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00001224/manifest.json"
+}
